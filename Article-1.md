@@ -6,6 +6,9 @@ Is it because of our unrevealed expectation that our in-laws be in tune with us 
 
 We often see them as our competitors and are urged to prove them wrong. All the meant-to-be casual conversations are exaggerated as criticism. Though we had led a comfortable life with our parents and siblings despite the differences and assortments, we struggle a ton to accept our in-laws as they are.
 
+Men, being of easy-going nature are not affected much by the in-law relationship while women being emotional bundles take in a lot of stress and are clueless about the ways to handle it.
+
+Mother-in-law and Daughter-in-law are poles apart having come from different generations. Why don't we think beyond the horizon and expand our thought process? Certainly, the issues would sort out if atleast one of them is able to empathize with the go-throughs of the other!
 
 
 
