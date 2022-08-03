@@ -4,6 +4,9 @@ How many of us are happy with our mother-in-law/daughter-in-law? Leave alone the
 
 Is it because of our unrevealed expectation that our in-laws be in tune with us - their thought process, attitude, behavior, preferences, dressing sense, etc.? Or is it because of the predefined evaluation bar which we set for them prior to their entry in our life?
 
+We often see them as our competitors and are urged to prove them wrong. All the meant-to-be casual conversations are exaggerated as criticism. Though we had led a comfortable life with our parents and siblings despite the differences and assortments, we struggle a ton to accept our in-laws as they are.
+
+
 
 
 
