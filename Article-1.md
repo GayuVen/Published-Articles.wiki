@@ -21,5 +21,5 @@ Women of older generation displayed a heart of gold even when they were slapped 
 
 ## Hormonal Impacts
 While older women had been tied up with chores all throughout their life, they probably were too busy to notice the hormonal changes and the emotional impacts they had on them. Or maybe it could have gone unnoticed due to their healthy lifestyle or the strong emotional support they had in the joint families. But millenials are greatly swept by the hormonal changes, mood swings, depression, etc. It reflects in their day-to-day behaviors giving a negative branding to them. Pathetically, they are oblivious of it. They experience emotional breakouts when their expectations are not met, and it takes a great toll on their mental health. They were neither trained to handle it nor were they taught to think beyond it. As a result, they overthink petty issues and take stress on silly matters.
-
+ 
 
