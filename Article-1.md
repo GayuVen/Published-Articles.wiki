@@ -10,6 +10,7 @@ Men, being of easy-going nature are not affected much by the in-law relationship
 
 Mother-in-law and Daughter-in-law are poles apart having come from different generations. Why don't we think beyond the horizon and expand our thought process? Certainly, the issues would sort out if atleast one of them is able to empathize with the go-throughs of the other!
 
-
+## Upbringing
+The foremost aspect to putforth is the brought-up nature. Elderly women were brought up in joint families, constituting grandparents, parents, and a lot of siblings. The joint family concept implicitly bestows the essence of sharing, adjustments, coexistence, family values and stronger emotional connections. In contrast, most of the younger women were brought up in a nuclear families which inculcates the concept of privacy, more personal preferences, individuality, and a lot more pampering.
 
 
