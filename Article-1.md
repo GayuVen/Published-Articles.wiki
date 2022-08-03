@@ -13,4 +13,13 @@ Mother-in-law and Daughter-in-law are poles apart having come from different gen
 ## Upbringing
 The foremost aspect to putforth is the brought-up nature. Elderly women were brought up in joint families, constituting grandparents, parents, and a lot of siblings. The joint family concept implicitly bestows the essence of sharing, adjustments, coexistence, family values and stronger emotional connections. In contrast, most of the younger women were brought up in a nuclear families which inculcates the concept of privacy, more personal preferences, individuality, and a lot more pampering.
 
+## Ideologies
+Women of former generation were instilled with the idea that they are born to serve their husband's and in-law's family. They were taught to excel in cooking and household chores apart from their education. Conversely, millenial women weren't portrayed any less than men. They were edified to focus only on studies; hardly were they allowed to enter the kitchen.
+
+## Tolerance
+Women of older generation displayed a heart of gold even when they were slapped on their faces or treated on their toes by their husbands and in-laws. They generously accepted all odds in their married life and sacrificed their wishes for the sake of their children. Younger women can't stand even the simplest of mocks from their husband's family. They were neither taught to consider their husband and his family as next to god, nor were they brought-up in a way to prioritize other's wishes over their peace of mind. Instead, they were taught to be financially independent which molded them to be daring.
+
+## Hormonal Impacts
+While older women had been tied up with chores all throughout their life, they probably were too busy to notice the hormonal changes and the emotional impacts they had on them. Or maybe it could have gone unnoticed due to their healthy lifestyle or the strong emotional support they had in the joint families. But millenials are greatly swept by the hormonal changes, mood swings, depression, etc. It reflects in their day-to-day behaviors giving a negative branding to them. Pathetically, they are oblivious of it. They experience emotional breakouts when their expectations are not met, and it takes a great toll on their mental health. They were neither trained to handle it nor were they taught to think beyond it. As a result, they overthink petty issues and take stress on silly matters.
+
 
