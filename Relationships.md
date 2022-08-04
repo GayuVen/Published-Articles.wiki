@@ -27,10 +27,10 @@ While older women had been tied up with chores all through their life, they prob
 ## Beliefs
 The beliefs on gender equality differ between the women of the older and younger generations. While elderly women were happy just with the financial support of their partners and restricted their sons to enter the kitchen or do household chores, younger women expect their partners to support them in day-to-day activities and wish to bring up their sons no less than their daughters in cooking and household chores.
 
-## Advise
+## Preference
 Women of older generation take pride in following ideas and suggestions from the elders of the family. They were open to numerous suggestions and found their solutions mostly within the showered ideas. Younger women were brought up in an era of smartphones and internet. No wonder they prefer internet's help over elder's advise. Moreover their exposure is so much that they know the pros and cons of everything before they decide on important matters - marriage, career, baby, etc., and hence any advise rendered to them would be embodied as stress.
 
-## Choices
+## Clothing
 Women of older generation prefer traditional clothing while millennials prefer modern dressing. In olden days, a woman was ranked based on her clothing, body language, etc., and hence they were brought up in a way that their internal and external self almost coincide. But if younger women had to be evaluvated based on their dressing and external factors, it would be a disaster. With a lot of westernization blooming in the late 80's, little can you expect them to prefer traditional clothing.
 
 ## And the list goes on...!
