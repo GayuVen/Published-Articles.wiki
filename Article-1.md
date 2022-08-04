@@ -38,5 +38,7 @@ To sum up, it is obvious that women of each generation are the way they are beca
 Instead of progressing the relationship through the phases of fault-finding, blame game, grumble, and unacceptance, why not we make a conscious effort to empathize with the mentality of the other person and endorse the differences? Though the easily stated advice demands a quantum leap in our thought process, it is all worth it in the end. This way, we can live our lives contrary to the fact that women are women’s worst enemies.
 
 
-### Author: Gayathri Venkatesan
-### Article Published Link: https://www.womensweb.in/2022/07/parallel-lines-never-meet-by-any-chance-and-so-are-the-in-law-duos-july22wk5ap/
+### Author: 
+Gayathri Venkatesan
+### Published Link:
+https://www.womensweb.in/2022/07/parallel-lines-never-meet-by-any-chance-and-so-are-the-in-law-duos-july22wk5ap/
