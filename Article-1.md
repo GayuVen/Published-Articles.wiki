@@ -2,6 +2,8 @@
 
 How many of us are happy with our mother-in-law/daughter-in-law? Leave alone the fact that we can never see them as our own mother or daughter, the least - are we able to accept them as one in our family? If the bitterness in the relationship prevails because of the unhealthy boundaries or emotional dependencies in the mother-son relationship, it’s a completely different story. Besides, what else is making the in-law relationship a bitter pill to swallow?
 
+![](https://cdn3.mycity4kids.com/images/article-images/client-apps/details/img-20180801-5b618d11df2af.png)
+
 Is it because of our unrevealed expectation that our in-laws be in tune with us – thought process, attitude, behavior, preferences, dressing sense, etc.? Or is it because of the predefined evaluation bar which we set for them prior to their entry in our life? Perhaps if our in-laws were someone who agrees to whatever we say and nods to whatever we do, our relationship with them would be divine?
 
 We often see them as our competitors and are urged to prove them wrong and act against their wishes. All the meant-to-be casual conversations are exaggerated as criticism. Though we have led a comfortable with our parents and siblings despite the differences and assortments, we struggle a ton to accept our in-laws as they are.
