@@ -14,6 +14,7 @@ We expect our in-laws to not intervene much in our personal preferences; so much
 ## Let your kids decide
 Giving choices to our kids and letting them choose is different from choosing it for them. Rendering unconditional love is different from loving them to the moon and back, but expecting them to return all the love back to us. Giving them time to find solutions to their problems is different from rushing to them with our solutions. Let's learn to respect their decisions without imparting our wishes. Let's not intervene in their choices assuming that they need our support. Even a 1 year old can clearly choose from choices and convey what he wants. Let's be a path guider, and not the path itself!
 
+## Sculpt yourself
 Motherhood is all about sculpting ourselves in addition to sculpting our children. After all, a fruit doesn't fall far from the tree and our kids majorly reflect us in many ways. Hence, what we are matters more than what we preach!
 
 ### Author:
